@@ -1,0 +1,377 @@
+*{
+    margin:0px;
+    padding: 0px;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: "Varta", sans-serif;
+}
+body{
+    background-color: black;
+}
+header{
+    width: 100%;
+    display: flex;
+    margin: 10px 0px;
+}
+.headerLeft{
+    flex-basis: 50%;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding-left: 10px;
+}
+.headerIcon1{
+   
+    margin-top: 5px;
+}
+.headerIcon1 i{
+     color: white;
+    font-size: 38px;
+}
+.headerIcon2{
+    background: #1f1f1f;
+    border-radius: 50%;
+    
+    padding: 10px 12px;
+    
+
+}
+.headerIcon2 i{
+    font-size: 24px;
+    color: white;
+}
+.headerLeft form{
+    display: flex;
+    gap: 10px;
+    background: #1f1f1f;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 25px;
+    position: relative;
+}
+.headerLeft form:hover{
+    border: 1px solid #b3b3b3;
+    cursor: pointer;
+}
+.headerLeft form:hover .ctrl{
+    display: flex;
+}
+.headerLeft form button{
+    border: none;
+    background-color: transparent;
+    color: #b3b3b3;
+}
+.headerLeft form i:nth-child(1){
+    font-size: 20px;
+    color: #b3b3b3;
+}
+.headerLeft form input{
+    border: none;
+    background-color: transparent;
+    width: 250px;
+    outline: none;
+    color: white;
+}
+.headerLeft form .ctrl{
+    display: none;
+    position: absolute;
+    right: 100px;
+    gap: 10px;
+}
+.headerLeft form i{
+    color: #b3b3b3;
+    font-size: 24px;
+}
+.headerLeft form .ctrl h3{
+     color: #b3b3b3;
+     border: 1px solid #b3b3b3;
+     border-radius: 5px;
+     padding: 3px 5px;
+     height: 25px;
+     text-align: center;
+}
+.headerLeft form p{
+    color: #b3b3b3;
+}
+.headerRight{
+    flex-basis: 50%;
+    display: flex;
+    align-items: center;
+}
+.headerRightC1{
+    flex-basis: 45%;
+   
+}
+.headerRightC1 button{
+    border: none;
+    background: transparent;
+    color: #b3b3b3;
+    font-size: 18px;
+    padding-right: 10px;
+}
+.headerRightC1 button:hover,.headerRightC2 button:hover{
+    transform: scale(1.03);
+    color: white;
+}
+.headerRightC2{
+    flex-basis: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+.headerRightC2 button:nth-child(1),.headerRightC2 button:nth-child(2){
+    border: none;
+    background: transparent;
+    color: #b3b3b3;
+    font-size: 18px;
+}
+.headerRight p{
+    color: #b3b3b3;
+    padding-right: 20px;
+}
+.headerRightC2 button a{
+    color: #b3b3b3;
+}
+.headerRightC2 button:nth-child(3){
+    color: black;
+    border: none;
+    background: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 500;
+}
+.mainSection{
+    width: 100%;
+    display: flex;
+}
+aside{
+    flex-basis: 25%;
+    background: #121212;
+    border-radius: 10px;
+    padding: 20px 10px 40px 10px;
+}
+.library{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+}
+.library h3{
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+.library i{
+    color: #b3b3b3;
+}
+.playlist{
+    height: 170px;
+    overflow-y: scroll;
+}
+.playlist1{
+    background: #1f1f1f;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.playlist1 h4{
+    color: white;
+    font-size: 16px;
+    font-weight: 800;
+}
+.playlist1 p{
+    color: white;
+    font-size: 14px;
+    font-weight: 800;
+    padding: 10px 0px;
+}
+.playlist1 button{
+    background: white;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 30px;
+    margin-top: 10px;
+}
+.playlist1 button:hover{
+    transform: scale(1.03);
+}
+.asideFooter{
+    padding: 20px 0px;
+}
+.asideFooter ul{
+    display: flex;
+    gap: 10px;
+     margin-bottom: 10px;
+}
+.asideFooter ul li a{
+    color: #b3b3b3;
+    font-size: 14px;
+   
+}
+.asideFooter button{
+    background: transparent;
+    border: none;
+    margin-bottom: 10px;
+}
+.asideFooter button a{
+     color: white;
+     font-size: 14px;
+}
+.asideFooter button:hover a{
+    border-bottom: 1px solid white;
+}
+aside>button{
+    background: black;
+    color: white;
+    border: 1px solid #ccc;
+    padding: 5px 15px;
+    border-radius: 30px;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 800;
+}
+aside>button:hover{
+    border: 1px solid #cdcdcd;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.songList{
+    flex-basis: 73%;
+    background: #121212;
+    border-radius: 10px;
+    padding: 20px 30px;
+    height: 650px;
+    overflow-y: scroll;
+    margin-left: 10px;
+}
+.songHead{
+    display: flex;
+    justify-content: space-between;
+}
+.songHead h2 a{
+    color: white;
+    font-weight: bolder;
+}
+.songHead h4 a{
+    color: #b3b3b3;
+}
+.songHead h2:hover a,.songHead h4:hover a{
+    border-bottom: 1px solid white;
+}
+.songOutter,.ArtistOutter{
+    display: flex;
+    gap: 10px;
+}
+.song ,.Artist{
+    flex-grow: 1;
+    position: relative;
+    padding: 20px 10px;
+}
+.song img{
+    width: 100%;
+    border-radius: 10px;
+}
+.Artist img{
+    width: 100%;
+    border-radius: 50%;
+}
+.song h3 a ,.Artist h3 a{
+    color: white;
+    font-weight: bold;
+}
+.playIcon{
+    background: #1ed65e;
+    position: absolute;
+    padding:  10px;
+    border-radius: 50%;
+    right: 20px;
+    top: 80px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+.playIcon i{
+    font-size: 22px;  
+}
+.song p a,.Artist p a{
+    color: #b3b3b3;
+}
+.song:hover ,.Artist:hover{
+    background: #1f1f1f;
+    border-radius: 10px;
+}
+.song:hover .playIcon,.Artist:hover .playIcon2{
+    display: flex;
+    top: 110px;
+}
+.song h3:hover a,.song p:hover a,.Artist h3:hover a{
+    border-bottom: 1px solid white;
+}
+.playIcon2{
+    background: #1ed65e;
+    position: absolute;
+    padding: 10px;
+    border-radius: 50%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    right: 15px;
+    top: 100px;
+}
+.playIcon2 i{
+    font-size: 24px;
+}
+footer{
+    padding: 50px 0px;
+}
+.footerMain{
+    display: flex;
+    padding: 40px 0px;
+}
+.footerMain ul{
+    flex-basis: 20%;
+}
+.footerMain ul h4{
+    color: white;
+    margin-bottom: 10px;
+}
+.footerMain ul li{
+    line-height: 30px;
+}
+.footerMain ul li a{
+    color: #b3b3b3;
+    
+}
+.footerMain ul li:hover a{
+    border-bottom: 1px solid white;
+}
+.footerLogo{
+    display: flex;
+    height: 50px;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.footerIcon{
+    background: #1f1f1f;
+    border-radius: 50%;
+    padding: 5px
+}
+.footerIcon i{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+}
+.footerLast{
+    padding-top: 40px;
+}
+.footerLast p{
+    color: #b3b3b3;
+}
